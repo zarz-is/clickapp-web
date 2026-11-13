@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clickapp — Privacy Policy / Política de Privacidad · Grupo Garma</title>
+  <style>
+    :root {
+      --bg: #f7f4ff;
+      --card: #ffffff;
+      --text: #1b122b;
+      --muted: #5b4e73;
+      --accent: #7c2ae8;
+      --accent-dark: #5c18b8;
+      --accent-soft: #f0e6ff;
+      --border: #e6dcf7;
+      --green: #159957;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #ede2ff 0%, var(--bg) 320px);
+      color: var(--text);
+      line-height: 1.68;
+    }
+    .container { max-width: 860px; margin: 36px auto; padding: 0 20px 64px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+      box-shadow: 0 14px 38px rgba(60, 18, 120, 0.08);
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .lang-switch { display: inline-flex; background: var(--accent-soft); padding: 4px; border-radius: 999px; gap: 4px; }
+    .lang-btn {
+      border: none; background: transparent; color: var(--accent-dark); font-weight: 700;
+      padding: 7px 14px; border-radius: 999px; cursor: pointer; font-size: 0.9rem;
+    }
+    .lang-btn.active { background: var(--accent); color: #fff; }
+    .badge {
+      display: inline-block;
+      background: #e9f9f0;
+      color: var(--green);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; }
+    h2 { margin-top: 26px; margin-bottom: 8px; font-size: 1.15rem; color: #2f1857; }
+    p, li { color: var(--muted); }
+    .hidden { display: none; }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    code {
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    .footer-links {
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="topbar">
+        <strong style="font-size:1.25rem;">Clickapp &mdash; Privacy Policy</strong>
+        <div class="lang-switch">
+          <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+          <button class="lang-btn" id="btn-es" onclick="setLang('es')">Español</button>
+        </div>
+      </div>
+
+      <section id="content-en">
+        <span class="badge">Local Wi-Fi Control &middot; Zero Ads &middot; Opt-Out Diagnostics</span>
+        <h1>Privacy Policy</h1>
+        <p><strong>Last updated:</strong> November 2026 &middot; <strong>Developer:</strong> Grupo Garma &middot; <strong>Bundle ID:</strong> <code>com.grupo-garma.clickapp</code></p>
+        <p><strong>Clickapp</strong> is designed to protect your privacy. Your workspace commands, shortcuts, and Mac control actions stay strictly inside your local network.</p>
+
+        <h2>1. Local Network Communication Only</h2>
+        <p>All communication between Clickapp (iPad/iPhone) and Clickapp for Mac happens directly over your own local Wi-Fi or USB-C network via Bonjour (<code>_clickapp._tcp</code> on TCP port <code>49284</code>) with a user-confirmed 4-digit pairing PIN.</p>
+        <ul>
+          <li>We do <strong>not</strong> transmit your commands, keystrokes, clipboard, files, screen contents, or installed app icons to external servers.</li>
+          <li>Local workspace layouts and visual preferences are stored exclusively on your own device (<code>UserDefaults</code> and local <code>Application Support</code> files).</li>
+        </ul>
+
+        <h2>2. Optional Anonymous Technical Diagnostics</h2>
+        <p>To detect pairing issues, macOS Accessibility permission problems, or app crashes, Clickapp can send minimal anonymous technical events (app launches, session duration, platform, OS version, app version, and connection/permission error tags) associated only with a randomly generated <code>installId</code>.</p>
+        <ul>
+          <li><strong>No personal data:</strong> Never collects names, email addresses, IP addresses linked to identity, Apple IDs, shortcut contents, or typed text.</li>
+          <li><strong>No tracking:</strong> Zero third-party advertising SDKs, zero IDFA access, and zero cross-app tracking.</li>
+          <li><strong>Full user control (Opt-Out):</strong> You can disable anonymous diagnostics anytime from the <em>Anonymous diagnostics</em> toggle in the iPad/iPhone side drawer or the Connection view in Clickapp for Mac.</li>
+        </ul>
+
+        <h2>3. In-App Purchases (StoreKit 2)</h2>
+        <p>Clickapp offers a free tier (1 full workspace + Media, Emoji, and Gesture controls) and an optional one-time lifetime unlock (<strong>Clickapp Pro</strong>, <code>com.grupo-garma.clickapp.pro</code>) processed securely by Apple via StoreKit 2. We never receive or store your payment information.</p>
+
+        <h2>4. Your Rights &amp; Data Deletion</h2>
+        <p>You can toggle off anonymous diagnostics in-app at any time and remove all locally stored layouts and preferences by deleting Clickapp from your device.</p>
+
+        <h2>5. Contact</h2>
+        <p>If you have any questions about this Privacy Policy, contact Grupo Garma at <a href="mailto:grupo.garma.webs@gmail.com">grupo.garma.webs@gmail.com</a>.</p>
+      </section>
+
+      <section id="content-es" class="hidden">
+        <span class="badge">Control por Wi-Fi Local &middot; Cero Anuncios &middot; Diagnóstico Opcional</span>
+        <h1>Política de Privacidad</h1>
+        <p><strong>Última actualización:</strong> Noviembre de 2026 &middot; <strong>Desarrollador:</strong> Grupo Garma &middot; <strong>Identificador:</strong> <code>com.grupo-garma.clickapp</code></p>
+        <p>En <strong>Clickapp</strong> respetamos y protegemos tu privacidad. Tus accesos directos, espacios de trabajo y el control de tu Mac permanecen íntegramente en tu red local.</p>
+
+        <h2>1. Comunicación exclusiva en tu Red Local</h2>
+        <p>Toda la comunicación entre Clickapp (iPad/iPhone) y Clickapp para Mac se realiza directamente dentro de tu propia red Wi-Fi local o mediante USB-C usando Bonjour (<code>_clickapp._tcp</code>, puerto TCP <code>49284</code>) tras validar un código PIN de 4 dígitos.</p>
+        <ul>
+          <li><strong>No</strong> enviamos a servidores externos tus comandos, pulsaciones de teclado, portapapeles, archivos, capturas ni iconos de tus aplicaciones.</li>
+          <li>Tus espacios, botones y preferencias visuales se guardan exclusivamente en la memoria local de tu dispositivo (<code>UserDefaults</code> y carpeta local <code>Application Support</code>).</li>
+        </ul>
+
+        <h2>2. Diagnóstico técnico anónimo y opcional</h2>
+        <p>Para detectar fallos de vinculación, permisos de Accesibilidad en macOS o estabilidad, Clickapp puede enviar eventos técnicos mínimos y anónimos (aperturas de app, duración de sesión, plataforma, versión del sistema/app y códigos técnicos de error) vinculados únicamente a un identificador aleatorio de instalación (<code>installId</code>).</p>
+        <ul>
+          <li><strong>Sin datos personales:</strong> Nunca recopilamos nombre, correo electrónico, IP almacenada con identidad, Apple ID, contenido de tus atajos ni texto escrito.</li>
+          <li><strong>Cero publicidad y cero rastreo:</strong> Sin SDKs publicitarios de terceros, sin acceso a IDFA y sin seguimiento entre aplicaciones.</li>
+          <li><strong>Control total (Opt-out):</strong> Puedes desactivar el envío de diagnósticos en cualquier momento desde el interruptor <em>Diagnóstico anónimo</em> en el menú lateral de iPad/iPhone o en la pestaña Conexión de Clickapp para Mac.</li>
+        </ul>
+
+        <h2>3. Compra única integrada (StoreKit 2)</h2>
+        <p>Clickapp ofrece un nivel gratuito (1 espacio completo + Multimedia, Emojis y Gestos) y un desbloqueo opcional de pago único de por vida (<strong>Clickapp Pro</strong>, <code>com.grupo-garma.clickapp.pro</code>) gestionado íntegramente por Apple mediante StoreKit 2. Nunca accedemos ni almacenamos tus datos bancarios.</p>
+
+        <h2>4. Tus derechos y eliminación de datos</h2>
+        <p>Puedes desactivar el diagnóstico anónimo dentro de la app en cualquier momento y eliminar por completo todas las configuraciones locales desinstalando Clickapp de tu dispositivo.</p>
+
+        <h2>5. Contacto</h2>
+        <p>Si tienes cualquier pregunta sobre esta Política de Privacidad, escribe a Grupo Garma en <a href="mailto:grupo.garma.webs@gmail.com">grupo.garma.webs@gmail.com</a>.</p>
+      </section>
+
+      <div class="footer-links">
+        <a href="./index.html" id="support-link">Support &amp; Mac Companion Download &rarr;</a>
+        <span style="color: var(--muted);">&copy; 2026 Grupo Garma</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isEs = lang === 'es';
+      document.getElementById('content-en').classList.toggle('hidden', isEs);
+      document.getElementById('content-es').classList.toggle('hidden', !isEs);
+      document.getElementById('btn-en').classList.toggle('active', !isEs);
+      document.getElementById('btn-es').classList.toggle('active', isEs);
+      document.getElementById('support-link').innerHTML = isEs
+        ? 'Soporte y Descarga para Mac &rarr;'
+        : 'Support &amp; Mac Companion Download &rarr;';
+      document.documentElement.lang = lang;
+    }
+    (function init() {
+      var params = new URLSearchParams(window.location.search);
+      var forced = params.get('lang');
+      var navLang = (navigator.language || 'en').toLowerCase();
+      setLang((forced === 'es' || (!forced && navLang.startsWith('es'))) ? 'es' : 'en');
+    })();
+  </script>
+</body>
+</html>

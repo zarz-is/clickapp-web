@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clickapp — Support / Soporte · Grupo Garma</title>
+  <style>
+    :root {
+      --bg: #f7f4ff;
+      --card: #ffffff;
+      --text: #1b122b;
+      --muted: #5b4e73;
+      --accent: #7c2ae8;
+      --accent-dark: #5c18b8;
+      --accent-soft: #f0e6ff;
+      --border: #e6dcf7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #ede2ff 0%, var(--bg) 320px);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container { max-width: 860px; margin: 36px auto; padding: 0 20px 64px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+      box-shadow: 0 14px 38px rgba(60, 18, 120, 0.08);
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.25rem; }
+    .brand-badge {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, #9b4dff, #5c18b8); color: #fff; font-size: 1rem;
+    }
+    .lang-switch { display: inline-flex; background: var(--accent-soft); padding: 4px; border-radius: 999px; gap: 4px; }
+    .lang-btn {
+      border: none; background: transparent; color: var(--accent-dark); font-weight: 700;
+      padding: 7px 14px; border-radius: 999px; cursor: pointer; font-size: 0.9rem;
+    }
+    .lang-btn.active { background: var(--accent); color: #fff; }
+    h1 { margin: 0 0 10px; font-size: 1.8rem; }
+    h2 { margin-top: 28px; margin-bottom: 10px; font-size: 1.18rem; color: #2f1857; }
+    p, li { color: var(--muted); }
+    .hidden { display: none; }
+    .download-box {
+      background: linear-gradient(135deg, #f8f3ff, #efe4ff);
+      border: 1px solid #d9c2ff;
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin: 20px 0 24px;
+    }
+    .download-box h3 { margin: 0 0 6px; color: #2a124d; font-size: 1.1rem; }
+    .btn-primary {
+      display: inline-block;
+      margin-top: 10px;
+      background: linear-gradient(135deg, #8b3dff, #631cc9);
+      color: #fff !important;
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-decoration: none !important;
+      box-shadow: 0 6px 18px rgba(124, 42, 232, 0.25);
+    }
+    .faq-box {
+      background: #faf8ff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .faq-box strong { color: var(--text); display: block; margin-bottom: 4px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .footer-links {
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+    code {
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="topbar">
+        <div class="brand">
+          <span class="brand-badge">⌘</span>
+          <span>Clickapp &mdash; Support</span>
+        </div>
+        <div class="lang-switch">
+          <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+          <button class="lang-btn" id="btn-es" onclick="setLang('es')">Español</button>
+        </div>
+      </div>
+
+      <section id="content-en">
+        <h1>Help, Setup &amp; Support</h1>
+        <p>Welcome to the official support page for <strong>Clickapp</strong> (iPad &amp; iPhone) and <strong>Clickapp for Mac</strong>, developed by <strong>Grupo Garma</strong>. Turn your iPad or iPhone into a customizable wireless macro pad, app launcher, Live Mac Dock, and media controller over your local network.</p>
+
+        <div class="download-box">
+          <h3>Step 1 &middot; Download Clickapp for Mac (Companion App)</h3>
+          <p style="margin: 6px 0 8px;">To connect your iPad or iPhone to your Mac, install and open the companion Mac server on macOS 14 or newer.</p>
+          <a class="btn-primary" href="https://github.com/zarz-is/clickapp-releases/releases" target="_blank" rel="noopener noreferrer">Download Clickapp for Mac (.dmg) &rarr;</a>
+        </div>
+
+        <h2>Quick Setup Guide</h2>
+        <ol>
+          <li>Connect your <strong>Mac</strong> and <strong>iPad/iPhone</strong> to the <strong>same Wi-Fi network</strong> (or USB-C).</li>
+          <li>Open <strong>Clickapp</strong> on your Mac and grant <strong>Accessibility</strong> permission when prompted (<em>System Settings &rarr; Privacy &amp; Security &rarr; Accessibility</em>) so shortcuts, window tiling, and emoji typing work.</li>
+          <li>Open <strong>Clickapp</strong> on your iPad or iPhone and tap the Mac when detected, or tap the help icon to enter the <strong>4-digit pairing code</strong> shown on your Mac.</li>
+        </ol>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-box">
+          <strong>What is included for free vs. Clickapp Pro?</strong>
+          Clickapp Free includes 1 full customizable workspace (8 tiles), quick Audio &amp; Media controls, the Emoji bar, and multi-finger Touch Gestures. <strong>Clickapp Pro</strong> is a one-time lifetime purchase (no subscriptions) that unlocks up to 8 workspaces and the Live Mac Dock, and includes a <em>Restore Purchases</em> option.
+        </div>
+        <div class="faq-box">
+          <strong>Can I explore the iPad/iPhone interface before installing the Mac app?</strong>
+          Yes. On the Connection Hub screen, tap the panel button and choose <em>Preview Interface Without Mac</em> to test workspace tiles, customization, and media/emoji bars locally.
+        </div>
+        <div class="faq-box">
+          <strong>My iPad/iPhone cannot find my Mac on Wi-Fi. What should I check?</strong>
+          Make sure both devices are on the same local Wi-Fi network without an active VPN blocking local discovery (<code>_clickapp._tcp</code> on TCP port <code>49284</code>), and verify Local Network permission is enabled under iOS/iPadOS <em>Settings &rarr; Privacy &amp; Security &rarr; Local Network</em>. You can also enter your Mac's local IP manually inside the pairing sheet.
+        </div>
+        <div class="faq-box">
+          <strong>How do I turn off anonymous technical diagnostics?</strong>
+          Open the side drawer in Clickapp for iPad/iPhone (swipe from the left edge) or the Connection tab in Clickapp for Mac and toggle off <em>Anonymous diagnostics</em> anytime.
+        </div>
+
+        <h2>Contact Developer Support</h2>
+        <p>Need help pairing your Mac, restoring a purchase, or reporting a bug? Email Grupo Garma at <a href="mailto:grupo.garma.webs@gmail.com">grupo.garma.webs@gmail.com</a>.</p>
+      </section>
+
+      <section id="content-es" class="hidden">
+        <h1>Ayuda, Instalación y Soporte</h1>
+        <p>Bienvenido a la página oficial de soporte de <strong>Clickapp</strong> (iPad e iPhone) y <strong>Clickapp para Mac</strong>, desarrollada por <strong>Grupo Garma</strong>. Convierte tu iPad o iPhone en un panel táctil inalámbrico personalizable con espacios, Dock del Mac en vivo, atajos y control multimedia por red local.</p>
+
+        <div class="download-box">
+          <h3>Paso 1 &middot; Descargar Clickapp para Mac (App Compañera)</h3>
+          <p style="margin: 6px 0 8px;">Para controlar tu ordenador desde el iPad o iPhone, instala y abre el servidor compañero en tu Mac (macOS 14 o superior).</p>
+          <a class="btn-primary" href="https://github.com/zarz-is/clickapp-releases/releases" target="_blank" rel="noopener noreferrer">Descargar Clickapp para Mac (.dmg) &rarr;</a>
+        </div>
+
+        <h2>Guía rápida de conexión</h2>
+        <ol>
+          <li>Conecta tu <strong>Mac</strong> y tu <strong>iPad/iPhone</strong> a la <strong>misma red Wi-Fi</strong> (o cable USB-C).</li>
+          <li>Abre <strong>Clickapp</strong> en tu Mac y concede permiso de <strong>Accesibilidad</strong> cuando lo solicite (<em>Ajustes del Sistema &rarr; Privacidad y seguridad &rarr; Accesibilidad</em>) para gestionar ventanas, atajos e inserción de emojis.</li>
+          <li>Abre <strong>Clickapp</strong> en tu iPad o iPhone y selecciona tu Mac automáticamente o introduce el <strong>código PIN de 4 dígitos</strong> mostrado en la ventana del Mac.</li>
+        </ol>
+
+        <h2>Preguntas Frecuentes</h2>
+        <div class="faq-box">
+          <strong>¿Qué incluye la versión gratuita y qué desbloquea Clickapp Pro?</strong>
+          Clickapp Gratis incluye 1 espacio personalizable completo (8 teclas), controles rápidos de Audio y Multimedia, barra de Emojis y Gestos táctiles. <strong>Clickapp Pro</strong> es un pago único de por vida (sin suscripciones) que desbloquea hasta 8 espacios y el Dock del Mac en vivo, con botón para <em>Restaurar compras</em>.
+        </div>
+        <div class="faq-box">
+          <strong>¿Puedo probar la interfaz en iPad/iPhone sin tener el Mac conectado?</strong>
+          Sí. Desde la pantalla de inicio, pulsa en abrir panel y selecciona <em>Vista previa sin Mac</em> para probar y personalizar tu espacio de trabajo.
+        </div>
+        <div class="faq-box">
+          <strong>El iPad/iPhone no detecta mi Mac. ¿Qué debo revisar?</strong>
+          Comprueba que ambos estén en la misma red Wi-Fi (sin VPN bloqueando el tráfico LAN por <code>_clickapp._tcp</code> / puerto <code>49284</code>) y que <strong>Red local</strong> esté permitida en <em>Ajustes &rarr; Privacidad y seguridad &rarr; Red local</em>. También puedes conectarte manualmente con la IP local de tu Mac desde la hoja de vinculación.
+        </div>
+        <div class="faq-box">
+          <strong>¿Cómo desactivo el diagnóstico técnico anónimo?</strong>
+          Puedes desactivar el interruptor <em>Diagnóstico anónimo</em> en cualquier momento desde el menú lateral en iPad/iPhone o desde la pestaña de Conexión en Clickapp para Mac.
+        </div>
+
+        <h2>Contacto de Soporte</h2>
+        <p>Si necesitas ayuda con la conexión, compras o incidencias técnicas, escribe a Grupo Garma en <a href="mailto:grupo.garma.webs@gmail.com">grupo.garma.webs@gmail.com</a>.</p>
+      </section>
+
+      <div class="footer-links">
+        <a href="./privacy-policy.html" id="privacy-link">Privacy Policy &rarr;</a>
+        <span style="color: var(--muted);">&copy; 2026 Grupo Garma</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isEs = lang === 'es';
+      document.getElementById('content-en').classList.toggle('hidden', isEs);
+      document.getElementById('content-es').classList.toggle('hidden', !isEs);
+      document.getElementById('btn-en').classList.toggle('active', !isEs);
+      document.getElementById('btn-es').classList.toggle('active', isEs);
+      document.getElementById('privacy-link').innerHTML = isEs
+        ? 'Política de Privacidad &rarr;'
+        : 'Privacy Policy &rarr;';
+      document.documentElement.lang = lang;
+    }
+    (function init() {
+      var params = new URLSearchParams(window.location.search);
+      var forced = params.get('lang');
+      var navLang = (navigator.language || 'en').toLowerCase();
+      setLang((forced === 'es' || (!forced && navLang.startsWith('es'))) ? 'es' : 'en');
+    })();
+  </script>
+</body>
+</html>
