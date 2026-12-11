@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClickDeck — Press Kit / Kit de Prensa · Grupo Garma</title>
+  <meta name="description" content="Official press kit for ClickDeck: Universal wireless Mac command deck & Live Mac Dock for iPad, iPhone & Mac. Fact sheet, HD screenshots, 1080p demo video, icon, and press contact." />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ClickDeck — Official Press Kit" />
+  <meta property="og:description" content="Turn your iPad or iPhone into a fast wireless command deck & Live Mac Dock over local Wi-Fi or USB-C. Free to start · $3.99 one-time Pro (no subscriptions)." />
+  <meta property="og:url" content="https://zarz-is.github.io/clickapp-web/prensa/" />
+  <meta property="og:image" content="https://zarz-is.github.io/clickapp-web/prensa/video-poster.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ClickDeck — Press Kit" />
+  <meta name="twitter:description" content="Wireless Mac command deck & Live Mac Dock for iPad, iPhone & Mac. Press assets, 1080p demo video & fact sheet." />
+  <meta name="twitter:image" content="https://zarz-is.github.io/clickapp-web/prensa/video-poster.jpg" />
+  <link rel="icon" type="image/png" href="./ClickDeck-Icon-1024.png" />
+
+  <style>
+    :root {
+      --bg: #f6f2ff;
+      --card: #ffffff;
+      --surface: #faf7ff;
+      --text: #191029;
+      --muted: #584b70;
+      --accent: #7c2ae8;
+      --accent-dark: #5715b3;
+      --accent-soft: #efe5ff;
+      --border: #e4d8f8;
+      --dark-card: #15082a;
+      --dark-border: rgba(196, 148, 255, 0.28);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #e9dcff 0%, var(--bg) 360px);
+      color: var(--text);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 980px; margin: 32px auto; padding: 0 20px 72px; }
+    .shell {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 32px 30px;
+      box-shadow: 0 18px 48px rgba(52, 16, 110, 0.09);
+    }
+    .topbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 14px; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 1.2rem; color: var(--text); text-decoration: none; }
+    .brand img { width: 38px; height: 38px; border-radius: 10px; box-shadow: 0 4px 12px rgba(124, 42, 232, 0.25); }
+    .brand-tag {
+      font-size: 0.74rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-dark);
+    }
+    .lang-switch { display: inline-flex; background: var(--accent-soft); padding: 4px; border-radius: 999px; gap: 4px; }
+    .lang-btn {
+      border: none; background: transparent; color: var(--accent-dark); font-weight: 700;
+      padding: 7px 15px; border-radius: 999px; cursor: pointer; font-size: 0.9rem;
+    }
+    .lang-btn.active { background: var(--accent); color: #fff; }
+    .hidden { display: none !important; }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at 85% 20%, rgba(168, 85, 247, 0.34), transparent 52%),
+                  linear-gradient(145deg, #1b0b36 0%, #100521 100%);
+      border: 1px solid var(--dark-border);
+      border-radius: 22px;
+      padding: 32px 28px;
+      color: #ffffff;
+      margin-bottom: 30px;
+    }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 5px 13px; border-radius: 999px;
+      background: rgba(168, 85, 247, 0.22); border: 1px solid rgba(216, 180, 254, 0.42);
+      color: #ebd9ff; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(1.75rem, 3.4vw, 2.35rem); line-height: 1.15; letter-spacing: -0.025em; color: #fff; }
+    .hero p { margin: 0 0 22px; color: rgba(235, 224, 255, 0.86); font-size: 1.05rem; max-width: 720px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 11px 20px; border-radius: 999px; font-weight: 700; font-size: 0.93rem;
+      text-decoration: none; cursor: pointer; border: none; transition: transform 0.14s ease, opacity 0.14s ease;
+    }
+    .btn:hover { transform: translateY(-1px); text-decoration: none; }
+    .btn-primary {
+      background: linear-gradient(135deg, #9345ff, #631cc9); color: #fff !important;
+      box-shadow: 0 8px 22px rgba(124, 42, 232, 0.35);
+    }
+    .btn-light { background: #ffffff; color: #190a30 !important; }
+    .btn-ghost-dark {
+      background: rgba(255, 255, 255, 0.10); color: #f3e8ff !important;
+      border: 1px solid rgba(216, 180, 254, 0.35);
+    }
+    .btn-outline {
+      background: var(--accent-soft); color: var(--accent-dark) !important;
+      border: 1px solid #d7c0ff;
+    }
+
+    h2 {
+      margin: 34px 0 14px; font-size: 1.28rem; color: #241042;
+      letter-spacing: -0.015em; display: flex; align-items: center; gap: 8px;
+    }
+    p, li { color: var(--muted); }
+
+    /* Video Card */
+    .video-card {
+      background: var(--dark-card); border: 1px solid var(--dark-border);
+      border-radius: 20px; overflow: hidden; padding: 14px;
+      box-shadow: 0 16px 38px rgba(20, 6, 46, 0.16);
+    }
+    .video-card video {
+      width: 100%; display: block; border-radius: 13px; background: #090314;
+      aspect-ratio: 16 / 9;
+    }
+    .video-meta {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; padding: 14px 6px 4px; color: rgba(235, 224, 255, 0.82); font-size: 0.88rem;
+    }
+
+    /* Fact Sheet Grid */
+    .facts-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 12px;
+    }
+    .fact {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 15px; padding: 15px 17px;
+    }
+    .fact-k {
+      font-size: 0.74rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--accent); margin-bottom: 4px;
+    }
+    .fact-v { font-size: 0.96rem; font-weight: 700; color: var(--text); }
+    .fact-sub { font-size: 0.85rem; color: var(--muted); margin-top: 3px; }
+
+    /* Copyable Boilerplate */
+    .copy-box {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 18px 20px; position: relative;
+    }
+    .copy-box p { margin: 0 0 12px; color: var(--text); font-size: 0.97rem; }
+    .copy-box p:last-of-type { margin-bottom: 0; }
+    .feature-list { margin: 12px 0 0; padding-left: 20px; }
+    .feature-list li { margin-bottom: 6px; }
+
+    /* Screenshots Grid */
+    .shots-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 16px;
+    }
+    .shot-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; overflow: hidden; display: flex; flex-direction: column;
+    }
+    .shot-card a.shot-thumb { display: block; background: #140728; overflow: hidden; }
+    .shot-card img { width: 100%; display: block; aspect-ratio: 16 / 10; object-fit: cover; transition: transform 0.2s ease; }
+    .shot-card a.shot-thumb:hover img { transform: scale(1.02); }
+    .shot-info { padding: 14px 15px; display: flex; flex-direction: column; gap: 8px; flex: 1; justify-content: space-between; }
+    .shot-title { font-weight: 800; font-size: 0.95rem; color: var(--text); }
+    .shot-dim { font-size: 0.82rem; color: var(--muted); }
+
+    /* App Icon Card */
+    .icon-row {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 22px;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 20px 22px;
+    }
+    .icon-swatches { display: flex; gap: 12px; }
+    .swatch {
+      width: 96px; height: 96px; border-radius: 20px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .swatch.dark { background: #140728; }
+    .swatch.light { background: #ede3ff; border: 1px solid var(--border); }
+    .swatch img { width: 68px; height: 68px; border-radius: 16px; box-shadow: 0 8px 18px rgba(0,0,0,0.28); }
+    .icon-meta { flex: 1; min-width: 220px; }
+    .icon-meta strong { display: block; font-size: 1.02rem; color: var(--text); margin-bottom: 4px; }
+
+    /* Contact Card */
+    .contact-box {
+      background: linear-gradient(135deg, #f8f3ff, #eee3ff);
+      border: 1px solid #d9c2ff; border-radius: 18px; padding: 22px 24px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .contact-box h3 { margin: 0 0 4px; font-size: 1.12rem; color: #241042; }
+    .contact-box p { margin: 0; font-size: 0.94rem; }
+
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .footer-links {
+      margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 0.92rem;
+    }
+    .toast-copy {
+      font-size: 0.84rem; font-weight: 700; color: #059669; margin-left: 6px;
+    }
+
+    @media (max-width: 640px) {
+      .shell { padding: 22px 18px; }
+      .hero { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="shell">
+      <div class="topbar">
+        <a class="brand" href="../">
+          <img src="./ClickDeck-Icon-1024.png" alt="ClickDeck App Icon" />
+          <span>ClickDeck</span>
+          <span class="brand-tag" id="top-badge">Press Kit</span>
+        </a>
+        <div class="lang-switch">
+          <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+          <button class="lang-btn" id="btn-es" onclick="setLang('es')">Español</button>
+        </div>
+      </div>
+
+      <!-- ===================== ENGLISH PRESS KIT ===================== -->
+      <section id="content-en">
+        <div class="hero">
+          <div class="hero-eyebrow">Official Press Kit &middot; Product Hunt Launch · Jan 12, 2027</div>
+          <h1>ClickDeck: Turn your iPad or iPhone into a wireless Mac command deck.</h1>
+          <p>A single Universal App for iPhone, iPad, and Mac (macOS 14+) that launches real Mac app icons, replicates your Live Mac Dock, snaps windows, and runs Multi-Click macros over local Wi-Fi or USB-C — zero cloud lag, zero subscriptions.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="./ClickDeck-Pro-Demo-1080p.mp4" download="ClickDeck-Pro-Demo-1080p.mp4">&#8681; Download Demo MP4 (1080p · 7.4 MB)</a>
+            <a class="btn btn-light" href="https://apps.apple.com/app/id6835347266" target="_blank" rel="noopener noreferrer">View on the App Store &rarr;</a>
+            <a class="btn btn-ghost-dark js-yt-btn hidden" href="#" target="_blank" rel="noopener noreferrer">&#9654; Watch on YouTube</a>
+            <a class="btn btn-ghost-dark" href="#contact-en">Press Contact</a>
+          </div>
+        </div>
+
+        <h2>Demo Video (26s · 1080p · 60fps · Royalty-Free Audio)</h2>
+        <div class="video-card">
+          <video controls playsinline preload="metadata" poster="./video-poster.jpg">
+            <source src="./ClickDeck-Pro-Demo-1080p.mp4" type="video/mp4" />
+          </video>
+          <div class="video-meta">
+            <span>26 seconds &middot; 1920&times;1080 (16:9) &middot; 60 fps &middot; H.264 MP4 &middot; Original copyright-free audio</span>
+            <div class="btn-row">
+              <a class="btn btn-primary" style="padding:8px 16px;font-size:0.86rem;" href="./ClickDeck-Pro-Demo-1080p.mp4" download="ClickDeck-Pro-Demo-1080p.mp4">&#8681; Download MP4</a>
+              <button class="btn btn-ghost-dark" style="padding:8px 14px;font-size:0.86rem;" onclick="copyText('https://zarz-is.github.io/clickapp-web/prensa/ClickDeck-Pro-Demo-1080p.mp4', 'yt-copy-en')">Copy Direct MP4 URL</button>
+              <a class="btn btn-ghost-dark js-yt-btn hidden" style="padding:8px 14px;font-size:0.86rem;" href="#" target="_blank" rel="noopener noreferrer">&#9654; YouTube</a>
+              <span class="toast-copy" id="yt-copy-en"></span>
+            </div>
+          </div>
+        </div>
+
+        <h2>Fact Sheet</h2>
+        <div class="facts-grid">
+          <div class="fact">
+            <div class="fact-k">App Name</div>
+            <div class="fact-v">ClickDeck</div>
+            <div class="fact-sub">App Store: ClickDeck: Touch Deck &amp; Dock</div>
+          </div>
+          <div class="fact">
+            <div class="fact-k">Developer</div>
+            <div class="fact-v">Grupo Garma (Javier Villar)</div>
+            <div class="fact-sub">Independent studio · Spain</div>
+          </div>
+          <div class="fact">
+            <div class="fact-k">Product Hunt Launch</div>
+            <div class="fact-v">January 12, 2027</div>
+            <div class="fact-sub">Universal release already live on the App Store</div>
+          </div>
+          <div class="fact">
+            <div class="fact-k">Pricing Model</div>
+            <div class="fact-v">Free + $3.99 One-Time Pro</div>
+            <div class="fact-sub">3,99 € / $3.99 lifetime unlock · Zero subscriptions · Family Sharing</div>
+          </div>
+          <div class="fact">
+            <div class="fact-k">Platforms &amp; Requirements</div>
+            <div class="fact-v">iPhone, iPad &amp; Mac (Universal)</div>
+            <div class="fact-sub">iOS 17.0+, iPadOS 17.0+, macOS 14.0+ (Apple Silicon &amp; Intel)</div>
+          </div>
+          <div class="fact">
+            <div class="fact-k">Connectivity &amp; Privacy</div>
+            <div class="fact-v">100% Local Wi-Fi &amp; USB-C</div>
+            <div class="fact-sub">Bonjour + 4-digit PIN · Zero cloud servers · No account needed</div>
+          </div>
+        </div>
+
+        <h2>Overview &amp; Ready-to-Use Summary</h2>
+        <div class="copy-box">
+          <p id="boilerplate-en"><strong>ClickDeck</strong> turns any iPad or iPhone into a fast, tactile wireless command deck and Live Mac Dock over local Wi-Fi or USB-C. Designed as a single Universal App for iPhone, iPad, and Mac (macOS 14+), ClickDeck lets users launch real Mac apps with live running indicators, trigger Multi-Click macros, snap windows, control audio, and inject emojis with zero cloud latency. It is free forever with 1 full customizable workspace (8 tiles), while an optional <strong>$3.99 one-time lifetime Pro unlock</strong> (no subscriptions, Family Sharing included) expands to up to 8 workspaces (64 tiles), Drag &amp; Drop across spaces, and the Live Mac Dock.</p>
+          <ul class="feature-list">
+            <li><strong>Up to 8 Customizable Workspaces (64 Instant Tiles):</strong> Dedicated 2&times;4 glassmorphism decks for coding, design, audio production, or everyday window management.</li>
+            <li><strong>Live Mac Dock:</strong> Your real macOS Dock replicated live on iPad and iPhone for instant app switching.</li>
+            <li><strong>Multi-Click Macros, Hotkeys &amp; Window Tiling:</strong> Launch multiple apps in one tap, run Apple Shortcuts, or snap Mac windows left, right, or full screen.</li>
+            <li><strong>Native macOS Companion &amp; Mini-Dock:</strong> Included directly in the same Universal App Store download — no external installers.</li>
+            <li><strong>Dark Velvet &amp; Light Lavender Themes:</strong> Built for iPad, iPhone, foldable layouts, and standalone offline preview.</li>
+          </ul>
+          <div class="btn-row" style="margin-top:16px;">
+            <button class="btn btn-outline" onclick="copyText(document.getElementById('boilerplate-en').innerText, 'bp-en-msg')">Copy Press Summary</button>
+            <span class="toast-copy" id="bp-en-msg"></span>
+          </div>
+        </div>
+
+        <h2>High-Resolution Screenshots (3 Press Picks)</h2>
+        <div class="shots-grid">
+          <div class="shot-card">
+            <a class="shot-thumb" href="./screenshots/ClickDeck-01-Universal-Mac-iPad.png" target="_blank" rel="noopener noreferrer">
+              <img src="./screenshots/thumb-01.jpg" alt="ClickDeck Universal App on Mac and iPad" />
+            </a>
+            <div class="shot-info">
+              <div>
+                <div class="shot-title">Universal Mac &amp; iPad Deck</div>
+                <div class="shot-dim">2880 &times; 1800 px &middot; Lossless PNG</div>
+              </div>
+              <a class="btn btn-outline" style="padding:8px 14px;font-size:0.85rem;width:fit-content;" href="./screenshots/ClickDeck-01-Universal-Mac-iPad.png" download="ClickDeck-01-Universal-Mac-iPad.png">&#8681; Download PNG</a>
+            </div>
+          </div>
+
+          <div class="shot-card">
+            <a class="shot-thumb" href="./screenshots/ClickDeck-02-iPad-Deck-LiveDock.png" target="_blank" rel="noopener noreferrer">
+              <img src="./screenshots/thumb-02.jpg" alt="ClickDeck iPad Dark Velvet Touch Deck and Live Mac Dock" />
+            </a>
+            <div class="shot-info">
+              <div>
+                <div class="shot-title">Dark Velvet Deck &amp; Live Mac Dock</div>
+                <div class="shot-dim">2752 &times; 2064 px &middot; Lossless PNG</div>
+              </div>
+              <a class="btn btn-outline" style="padding:8px 14px;font-size:0.85rem;width:fit-content;" href="./screenshots/ClickDeck-02-iPad-Deck-LiveDock.png" download="ClickDeck-02-iPad-Deck-LiveDock.png">&#8681; Download PNG</a>
+            </div>
+          </div>
+
+          <div class="shot-card">
+            <a class="shot-thumb" href="./screenshots/ClickDeck-03-LightTheme-Windows.png" target="_blank" rel="noopener noreferrer">
+              <img src="./screenshots/thumb-03.jpg" alt="ClickDeck Light Lavender Theme and Window Tiling" />
+            </a>
+            <div class="shot-info">
+              <div>
+                <div class="shot-title">Light Lavender &amp; Window Tiling</div>
+                <div class="shot-dim">2752 &times; 2064 px &middot; Lossless PNG</div>
+              </div>
+              <a class="btn btn-outline" style="padding:8px 14px;font-size:0.85rem;width:fit-content;" href="./screenshots/ClickDeck-03-LightTheme-Windows.png" download="ClickDeck-03-LightTheme-Windows.png">&#8681; Download PNG</a>
+            </div>
+          </div>
+        </div>
+
+        <h2>App Icon (High Resolution)</h2>
+        <div class="icon-row">
+          <div class="icon-swatches">
+            <div class="swatch dark"><img src="./ClickDeck-Icon-1024.png" alt="ClickDeck Icon on dark background" /></div>
+            <div class="swatch light"><img src="./ClickDeck-Icon-1024.png" alt="ClickDeck Icon on light background" /></div>
+          </div>
+          <div class="icon-meta">
+            <strong>ClickDeck 3D Isometric Deck Icon</strong>
+            <p style="margin:0 0 12px;font-size:0.9rem;">1024 &times; 1024 px &middot; 24-bit RGB PNG &middot; Ready for editorial headers, newsletters, and review cards.</p>
+            <a class="btn btn-outline" href="./ClickDeck-Icon-1024.png" download="ClickDeck-Icon-1024.png">&#8681; Download 1024px Icon (PNG)</a>
+          </div>
+        </div>
+
+        <h2 id="contact-en">Press Contact</h2>
+        <div class="contact-box">
+          <div>
+            <h3>Javier Villar &middot; Grupo Garma</h3>
+            <p>Review requests, interviews, promo codes for ClickDeck Pro, or custom screenshots:</p>
+            <p style="margin-top:6px;"><a href="mailto:grupo.garma.webs@gmail.com">grupo.garma.webs@gmail.com</a></p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="mailto:grupo.garma.webs@gmail.com?subject=ClickDeck%20Press%20Inquiry">Email Press Contact</a>
+            <button class="btn btn-outline" onclick="copyText('grupo.garma.webs@gmail.com', 'email-en-msg')">Copy Email</button>
+            <span class="toast-copy" id="email-en-msg"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== KIT DE PRENSA EN ESPAÑOL ===================== -->
+      <section id="content-es" class="hidden">
+        <div class="hero">
+          <div class="hero-eyebrow">Kit de Prensa Oficial &middot; Lanzamiento Product Hunt · 12 de enero de 2027</div>
+          <h1>ClickDeck: Convierte tu iPad o iPhone en un panel táctil inalámbrico para tu Mac.</h1>
+          <p>Una única App Universal para iPhone, iPad y Mac (macOS 14+) que lanza tus apps del Mac con su icono real, replica el Dock del Mac en vivo, organiza ventanas y ejecuta macros Multi-Click por Wi-Fi local o USB-C — sin latencia en la nube y sin suscripciones.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="./ClickDeck-Pro-Demo-1080p.mp4" download="ClickDeck-Pro-Demo-1080p.mp4">&#8681; Descargar vídeo MP4 (1080p · 7,4 MB)</a>
+            <a class="btn btn-light" href="https://apps.apple.com/app/id6835347266" target="_blank" rel="noopener noreferrer">Ver en el App Store &rarr;</a>
+            <a class="btn btn-ghost-dark js-yt-btn hidden" href="#" target="_blank" rel="noopener noreferrer">&#9654; Ver en YouTube</a>
+            <a class="btn btn-ghost-dark" href="#contact-es">Contacto de prensa</a>
+          </div>
+        </div>
+
+        <h2>Vídeo Demo (26 s · 1080p · 60 fps · Audio libre de derechos)</h2>
+        <div class="video-card">
+          <video controls playsinline preload="metadata" poster="./video-poster.jpg">
+            <source src="./ClickDeck-Pro-Demo-1080p.mp4" type="video/mp4" />
+          </video>
+          <div class="video-meta">
+            <span>26 segundos &middot; 1920&times;1080 (16:9) &middot; 60 fps &middot; MP4 H.264 &middot; Música original sin copyright</span>
+            <div class="btn-row">
+              <a class="btn btn-primary" style="padding:8px 16px;font-size:0.86rem;" href="./ClickDeck-Pro-Demo-1080p.mp4" download="ClickDeck-Pro-Demo-1080p.mp4">&#8681; Descargar MP4</a>
+              <button class="btn btn-ghost-dark" style="padding:8px 14px;font-size:0.86rem;" onclick="copyText('https://zarz-is.github.io/clickapp-web/prensa/ClickDeck-Pro-Demo-1080p.mp4', 'yt-copy-es')">Copiar URL directa MP4</button>
+              <a class="btn btn-ghost-dark js-yt-btn hidden" style="padding:8px 14px;font-size:0.86rem;" href="#" target="_blank" rel="noopener noreferrer">&#9654; YouTube</a>
+              <span class="toast-copy" id="yt-copy-es"></span>
+            </div>
+          </div>
+        </div>
+
+        <h2>Ficha Técnica</h2>
+        <div class="facts-grid">
+          <div class="fact">
+            <div class="fact-k">Nombre de la app</div>
+            <div class="fact-v">ClickDeck</div>
+            <div class="fact-sub">App Store: ClickDeck: Panel Táctil &amp; Dock</div>
+          </div>
+          <div class="fact">
+            <div class="fact-k">Desarrollador</div>
+            <div class="fact-v">Grupo Garma (Javier Villar)</div>
+            <div class="fact-sub">Estudio independiente · España</div>
+          </div>
+          <div class="fact">
+            <div class="fact-k">Lanzamiento Product Hunt</div>
+            <div class="fact-v">12 de enero de 2027</div>
+            <div class="fact-sub">App Universal ya disponible en el App Store</div>
+          </div>
+          <div class="fact">
+            <div class="fact-k">Precio</div>
+            <div class="fact-v">Gratis + Pro 3,99 € pago único</div>
+            <div class="fact-sub">3,99 € / $3.99 de por vida · Sin suscripciones · En familia</div>
+          </div>
+          <div class="fact">
+            <div class="fact-k">Plataformas y requisitos</div>
+            <div class="fact-v">iPhone, iPad y Mac (Universal)</div>
+            <div class="fact-sub">iOS 17.0+, iPadOS 17.0+, macOS 14.0+ (Apple Silicon e Intel)</div>
+          </div>
+          <div class="fact">
+            <div class="fact-k">Conexión y privacidad</div>
+            <div class="fact-v">100 % Red local Wi-Fi y USB-C</div>
+            <div class="fact-sub">Bonjour + PIN de 4 dígitos · Sin nube · Sin cuentas</div>
+          </div>
+        </div>
+
+        <h2>Resumen para medios</h2>
+        <div class="copy-box">
+          <p id="boilerplate-es"><strong>ClickDeck</strong> convierte cualquier iPad o iPhone en un panel táctil inalámbrico ultrarrápido y en un Dock del Mac en vivo a través de tu red Wi-Fi local o cable USB-C. Distribuida como una única App Universal para iPhone, iPad y Mac (macOS 14+), permite abrir aplicaciones del Mac con su icono real e indicador LED de actividad, lanzar macros Multi-Click, organizar ventanas, controlar el volumen y escribir emojis sin servidores externos. Es gratuita para siempre con 1 espacio personalizable completo (8 teclas), mientras que <strong>ClickDeck Pro</strong> ofrece un desbloqueo único de por vida por <strong>3,99 €</strong> (sin suscripciones y compatible con En familia) que amplía hasta 8 espacios (64 teclas), arrastrar bloques entre espacios y el Dock del Mac en vivo.</p>
+          <ul class="feature-list">
+            <li><strong>Hasta 8 espacios personalizables (64 accesos):</strong> Paneles 2&times;4 independientes para programación, diseño, estudio musical o gestión de ventanas.</li>
+            <li><strong>Dock del Mac en vivo:</strong> Tu Dock real de macOS replicado en el iPad o iPhone para alternar entre apps al instante.</li>
+            <li><strong>Macros Multi-Click, atajos y ventanas:</strong> Abre varias apps en un toque, lanza Atajos de Apple o encaja ventanas a izquierda, derecha o pantalla completa.</li>
+            <li><strong>App nativa de macOS y Mini-Dock incluidos:</strong> Todo en la misma descarga del App Store, sin instaladores externos.</li>
+            <li><strong>Temas Terciopelo Oscuro y Lavanda Claro:</strong> Adaptado a iPad, iPhone, pantallas plegables y modo de vista previa sin Mac.</li>
+          </ul>
+          <div class="btn-row" style="margin-top:16px;">
+            <button class="btn btn-outline" onclick="copyText(document.getElementById('boilerplate-es').innerText, 'bp-es-msg')">Copiar resumen de prensa</button>
+            <span class="toast-copy" id="bp-es-msg"></span>
+          </div>
+        </div>
+
+        <h2>Capturas en alta resolución (Selección de prensa)</h2>
+        <div class="shots-grid">
+          <div class="shot-card">
+            <a class="shot-thumb" href="./screenshots/ClickDeck-01-Universal-Mac-iPad.png" target="_blank" rel="noopener noreferrer">
+              <img src="./screenshots/thumb-01.jpg" alt="ClickDeck App Universal en Mac e iPad" />
+            </a>
+            <div class="shot-info">
+              <div>
+                <div class="shot-title">App Universal Mac e iPad</div>
+                <div class="shot-dim">2880 &times; 1800 px &middot; PNG sin compresión</div>
+              </div>
+              <a class="btn btn-outline" style="padding:8px 14px;font-size:0.85rem;width:fit-content;" href="./screenshots/ClickDeck-01-Universal-Mac-iPad.png" download="ClickDeck-01-Universal-Mac-iPad.png">&#8681; Descargar PNG</a>
+            </div>
+          </div>
+
+          <div class="shot-card">
+            <a class="shot-thumb" href="./screenshots/ClickDeck-02-iPad-Deck-LiveDock.png" target="_blank" rel="noopener noreferrer">
+              <img src="./screenshots/thumb-02.jpg" alt="Panel táctil Terciopelo Oscuro y Live Mac Dock en iPad" />
+            </a>
+            <div class="shot-info">
+              <div>
+                <div class="shot-title">Panel Terciopelo Oscuro y Live Mac Dock</div>
+                <div class="shot-dim">2752 &times; 2064 px &middot; PNG sin compresión</div>
+              </div>
+              <a class="btn btn-outline" style="padding:8px 14px;font-size:0.85rem;width:fit-content;" href="./screenshots/ClickDeck-02-iPad-Deck-LiveDock.png" download="ClickDeck-02-iPad-Deck-LiveDock.png">&#8681; Descargar PNG</a>
+            </div>
+          </div>
+
+          <div class="shot-card">
+            <a class="shot-thumb" href="./screenshots/ClickDeck-03-LightTheme-Windows.png" target="_blank" rel="noopener noreferrer">
+              <img src="./screenshots/thumb-03.jpg" alt="Tema Lavanda Claro y organización de ventanas" />
+            </a>
+            <div class="shot-info">
+              <div>
+                <div class="shot-title">Lavanda Claro y Gestión de Ventanas</div>
+                <div class="shot-dim">2752 &times; 2064 px &middot; PNG sin compresión</div>
+              </div>
+              <a class="btn btn-outline" style="padding:8px 14px;font-size:0.85rem;width:fit-content;" href="./screenshots/ClickDeck-03-LightTheme-Windows.png" download="ClickDeck-03-LightTheme-Windows.png">&#8681; Descargar PNG</a>
+            </div>
+          </div>
+        </div>
+
+        <h2>Icono oficial en alta resolución</h2>
+        <div class="icon-row">
+          <div class="icon-swatches">
+            <div class="swatch dark"><img src="./ClickDeck-Icon-1024.png" alt="Icono ClickDeck sobre fondo oscuro" /></div>
+            <div class="swatch light"><img src="./ClickDeck-Icon-1024.png" alt="Icono ClickDeck sobre fondo claro" /></div>
+          </div>
+          <div class="icon-meta">
+            <strong>Icono 3D Isométrico de ClickDeck</strong>
+            <p style="margin:0 0 12px;font-size:0.9rem;">1024 &times; 1024 px &middot; PNG RGB 24 bits &middot; Listo para cabeceras editoriales, newsletters y reseñas.</p>
+            <a class="btn btn-outline" href="./ClickDeck-Icon-1024.png" download="ClickDeck-Icon-1024.png">&#8681; Descargar icono 1024px (PNG)</a>
+          </div>
+        </div>
+
+        <h2 id="contact-es">Contacto de prensa</h2>
+        <div class="contact-box">
+          <div>
+            <h3>Javier Villar &middot; Grupo Garma</h3>
+            <p>Solicitudes de análisis, entrevistas, códigos promocionales de ClickDeck Pro o capturas a medida:</p>
+            <p style="margin-top:6px;"><a href="mailto:grupo.garma.webs@gmail.com">grupo.garma.webs@gmail.com</a></p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="mailto:grupo.garma.webs@gmail.com?subject=Prensa%20ClickDeck">Escribir correo de prensa</a>
+            <button class="btn btn-outline" onclick="copyText('grupo.garma.webs@gmail.com', 'email-es-msg')">Copiar correo</button>
+            <span class="toast-copy" id="email-es-msg"></span>
+          </div>
+        </div>
+      </section>
+
+      <div class="footer-links">
+        <div>
+          <a href="../" id="support-link">Support &amp; Setup</a> &middot;
+          <a href="../privacy-policy.html" id="privacy-link">Privacy Policy</a> &middot;
+          <a href="https://apps.apple.com/app/id6835347266" target="_blank" rel="noopener noreferrer">App Store</a>
+        </div>
+        <span style="color: var(--muted);">&copy; 2026&ndash;2027 Grupo Garma</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Pega aquí la URL de YouTube cuando el vídeo esté publicado (ej. "https://youtu.be/XXXXXXXXXXX")
+    // para activar automáticamente los botones "Watch on YouTube / Ver en YouTube":
+    var YOUTUBE_VIDEO_URL = "";
+
+    function applyYouTubeButtons() {
+      if (!YOUTUBE_VIDEO_URL) return;
+      document.querySelectorAll('.js-yt-btn').forEach(function (el) {
+        el.href = YOUTUBE_VIDEO_URL;
+        el.classList.remove('hidden');
+      });
+    }
+
+    function setLang(lang) {
+      var isEs = lang === 'es';
+      document.getElementById('content-en').classList.toggle('hidden', isEs);
+      document.getElementById('content-es').classList.toggle('hidden', !isEs);
+      document.getElementById('btn-en').classList.toggle('active', !isEs);
+      document.getElementById('btn-es').classList.toggle('active', isEs);
+      document.getElementById('top-badge').textContent = isEs ? 'Kit de Prensa' : 'Press Kit';
+      document.getElementById('support-link').textContent = isEs ? 'Soporte e Instalación' : 'Support & Setup';
+      document.getElementById('privacy-link').textContent = isEs ? 'Política de Privacidad' : 'Privacy Policy';
+      document.documentElement.lang = lang;
+    }
+
+    function copyText(text, toastId) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { showCopied(toastId); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showCopied(toastId);
+      }
+    }
+
+    function showCopied(id) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      el.textContent = document.documentElement.lang === 'es' ? '¡Copiado!' : 'Copied!';
+      setTimeout(function () { el.textContent = ''; }, 2200);
+    }
+
+    (function init() {
+      applyYouTubeButtons();
+      var params = new URLSearchParams(window.location.search);
+      var forced = params.get('lang');
+      var navLang = (navigator.language || 'en').toLowerCase();
+      setLang((forced === 'es' || (!forced && navLang.startsWith('es'))) ? 'es' : 'en');
+    })();
+  </script>
+</body>
+</html>
